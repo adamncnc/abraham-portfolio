@@ -173,6 +173,21 @@
       "name": "騰勢",
       "notified_at": "2026-11-12",
       "subscription_period": "2026/11/19-2026/11/23"
+    },
+    "7801": {
+      "name": "華芸科技",
+      "notified_at": "2026-12-02",
+      "subscription_period": "2026/12/08-2026/12/10"
+    },
+    "7861": {
+      "name": "貝爾威勒",
+      "notified_at": "2026-12-02",
+      "subscription_period": "2026/12/08-2026/12/10"
+    },
+    "7872": {
+      "name": "登豐",
+      "notified_at": "2026-12-02",
+      "subscription_period": "2026/12/08-2026/12/10"
     }
   }
 }
