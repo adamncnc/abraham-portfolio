@@ -188,6 +188,16 @@
       "name": "登豐",
       "notified_at": "2026-12-02",
       "subscription_period": "2026/12/08-2026/12/10"
+    },
+    "7843": {
+      "name": "英柏得",
+      "notified_at": "2026-12-03",
+      "subscription_period": "2026/12/08-2026/12/10"
+    },
+    "7901": {
+      "name": "大大寬頻",
+      "notified_at": "2026-12-03",
+      "subscription_period": "2026/12/08-2026/12/10"
     }
   }
 }
