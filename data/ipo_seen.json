@@ -203,6 +203,21 @@
       "name": "禾碩康-KY",
       "notified_at": "2026-12-04",
       "subscription_period": "2026/12/10-2026/12/14"
+    },
+    "6599": {
+      "name": "普達系統",
+      "notified_at": "2026-12-09",
+      "subscription_period": "2026/12/16-2026/12/18"
+    },
+    "7762": {
+      "name": "吉晟生",
+      "notified_at": "2026-12-09",
+      "subscription_period": "2026/12/16-2026/12/18"
+    },
+    "7881": {
+      "name": "科明",
+      "notified_at": "2026-12-09",
+      "subscription_period": "2026/12/16-2026/12/18"
     }
   }
 }
