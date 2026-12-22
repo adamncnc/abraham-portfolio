@@ -228,6 +228,16 @@
       "name": "超秦",
       "notified_at": "2026-12-18",
       "subscription_period": "2026/12/28-2026/12/30"
+    },
+    "7669": {
+      "name": "碩正",
+      "notified_at": "2026-12-22",
+      "subscription_period": "2026/12/30-2027/01/04"
+    },
+    "7729": {
+      "name": "仲恩生醫",
+      "notified_at": "2026-12-22",
+      "subscription_period": "2026/12/30-2027/01/04"
     }
   }
 }
