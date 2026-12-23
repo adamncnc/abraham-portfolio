@@ -1,9 +1,8 @@
 name: IPO Watch
 
 on:
-  schedule:
-    # Daily 08:30 Taipei = 00:30 UTC, Mon-Fri
-    - cron: "30 0 * * 1-5"
+  # Schedule removed 2026-12-24 at Adam's request (no more automatic stock messages).
+  # Was: cron "30 0 * * 1-5" (daily 08:30 Taipei, Mon-Fri). Manual run still works.
   workflow_dispatch:  # Manual trigger button in Actions tab
 
 permissions:
