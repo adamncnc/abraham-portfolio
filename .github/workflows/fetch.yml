@@ -1,14 +1,7 @@
 name: Fetch Portfolio Prices
 
+# 2026-12-25 Adam：亞伯拉罕不再負責股票，自動排程停用；要恢復看這個檔的前一版。
 on:
-  schedule:
-    # Close-of-day snapshots only. Intraday LIVE prices come from the client-side relay
-    # (docs/js/app.js → abraham-quotes Worker, 30s during market hours) — not from
-    # committing to git every N min (that bloated the repo). Adam 2026-07-03.
-    # Taiwan market close + 1.5h buffer — Mon-Fri 15:00 Taipei = 07:00 UTC
-    - cron: "0 7 * * 1-5"
-    # US market close + 2h buffer — Tue-Sat 06:00 Taipei = 22:00 UTC (prev day)
-    - cron: "0 22 * * 1-5"
   workflow_dispatch:  # Manual trigger button in Actions tab
   push:
     branches: [main]
